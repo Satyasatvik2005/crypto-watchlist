@@ -17,7 +17,7 @@ const activeStreams = new Map();
 
 function subscribeToSymbol(symbol) {
     if (activeStreams.has(symbol)) return;
-    const streamUrl = `wss://stream.binance.com:9443/ws/${symbol.toLowerCase()}@ticker`;
+    const streamUrl = `wss://stream.binance.com/ws/${symbol.toLowerCase()}@ticker`;
     const ws = new WebSocket(streamUrl);
 
     ws.on('open', () => console.log(`✅ Crypto subscribed: ${symbol}`));
