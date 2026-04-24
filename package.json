@@ -1,0 +1,15 @@
+{
+  "name": "crypto-watchlist",
+  "version": "1.0.0",
+  "description": "Real-time crypto watchlist with Binance WebSocket",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "ws": "^8.14.2",
+    "yahoo-finance2": "^3.14.0"
+  }
+}
